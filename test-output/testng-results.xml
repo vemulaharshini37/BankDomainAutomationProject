@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="1" total="6" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-17T05:15:41Z" name="RegressionSuite" finished-at="2026-04-17T05:16:43Z" duration-ms="61586">
+    <groups>
+      <group name="regression">
+        <method signature="FundTransferTest.fundtransfer()[pri:1, instance:testClasses.FundTransferTest@3ce1e309]" name="fundtransfer" class="testClasses.FundTransferTest"/>
+        <method signature="LoginTest.Registerandlogin()[pri:0, instance:testClasses.LoginTest@32eff876]" name="Registerandlogin" class="testClasses.LoginTest"/>
+        <method signature="RegisterTest.validatingRegistrationLink()[pri:1, instance:testClasses.RegisterTest@8dbdac1]" name="validatingRegistrationLink" class="testClasses.RegisterTest"/>
+        <method signature="RequestLoanApplicationTest.LoanApp()[pri:1, instance:testClasses.RequestLoanApplicationTest@6e20b53a]" name="LoanApp" class="testClasses.RequestLoanApplicationTest"/>
+        <method signature="UpdatedInfoTest.UpdatedInfo()[pri:1, instance:testClasses.UpdatedInfoTest@71809907]" name="UpdatedInfo" class="testClasses.UpdatedInfoTest"/>
+      </group> <!-- regression -->
+      <group name="smoke">
+        <method signature="FundTransferTest.fundtransfer()[pri:1, instance:testClasses.FundTransferTest@3ce1e309]" name="fundtransfer" class="testClasses.FundTransferTest"/>
+        <method signature="UpdatedInfoTest.UpdatedInfo()[pri:1, instance:testClasses.UpdatedInfoTest@71809907]" name="UpdatedInfo" class="testClasses.UpdatedInfoTest"/>
+      </group> <!-- smoke -->
+    </groups>
+    <test started-at="2026-04-17T05:15:41Z" name="ChromeTest" finished-at="2026-04-17T05:16:43Z" duration-ms="61586">
+      <class name="testClasses.RequestLoanApplicationTest">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:testClasses.RequestLoanApplicationTest@6e20b53a]" started-at="2026-04-17T05:16:02Z" name="setUp" finished-at="2026-04-17T05:16:05Z" duration-ms="3345" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="LoanApp()[pri:1, instance:testClasses.RequestLoanApplicationTest@6e20b53a]" started-at="2026-04-17T05:16:05Z" name="LoanApp" description="Validating register Link" finished-at="2026-04-17T05:16:11Z" duration-ms="5585" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoanApp -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:testClasses.RequestLoanApplicationTest@6e20b53a]" started-at="2026-04-17T05:16:11Z" name="closeBrowser" finished-at="2026-04-17T05:16:11Z" duration-ms="145" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- testClasses.RequestLoanApplicationTest -->
+      <class name="testClasses.RegisterTest">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:testClasses.RegisterTest@8dbdac1]" started-at="2026-04-17T05:15:58Z" name="setUp" finished-at="2026-04-17T05:16:01Z" duration-ms="2745" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="validatingRegistrationLink()[pri:1, instance:testClasses.RegisterTest@8dbdac1]" started-at="2026-04-17T05:16:01Z" name="validatingRegistrationLink" description="Validating register Link" finished-at="2026-04-17T05:16:02Z" duration-ms="656" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validatingRegistrationLink -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:testClasses.RegisterTest@8dbdac1]" started-at="2026-04-17T05:16:02Z" name="closeBrowser" finished-at="2026-04-17T05:16:02Z" duration-ms="150" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- testClasses.RegisterTest -->
+      <class name="testClasses.UpdatedInfoTest">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:testClasses.UpdatedInfoTest@71809907]" started-at="2026-04-17T05:16:11Z" name="setUp" finished-at="2026-04-17T05:16:14Z" duration-ms="2698" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="UpdatedInfo()[pri:1, instance:testClasses.UpdatedInfoTest@71809907]" started-at="2026-04-17T05:16:14Z" name="UpdatedInfo" description="UpdatedInfoTest" finished-at="2026-04-17T05:16:34Z" duration-ms="20573" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- UpdatedInfo -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:testClasses.UpdatedInfoTest@71809907]" started-at="2026-04-17T05:16:34Z" name="closeBrowser" finished-at="2026-04-17T05:16:35Z" duration-ms="138" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- testClasses.UpdatedInfoTest -->
+      <class name="testClasses.LoginTest">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:testClasses.LoginTest@32eff876]" started-at="2026-04-17T05:15:41Z" name="setUp" finished-at="2026-04-17T05:15:46Z" duration-ms="4416" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="Registerandlogin()[pri:0, instance:testClasses.LoginTest@32eff876]" started-at="2026-04-17T05:15:46Z" name="Registerandlogin" description=" verifying the login page" finished-at="2026-04-17T05:15:58Z" duration-ms="12602" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Registerandlogin -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:testClasses.LoginTest@32eff876]" started-at="2026-04-17T05:15:58Z" name="closeBrowser" finished-at="2026-04-17T05:15:58Z" duration-ms="119" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- testClasses.LoginTest -->
+      <class name="testClasses.FundTransferTest">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:testClasses.FundTransferTest@3ce1e309]" started-at="2026-04-17T05:16:35Z" name="setUp" finished-at="2026-04-17T05:16:37Z" duration-ms="2253" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="fundtransfer()[pri:1, instance:testClasses.FundTransferTest@3ce1e309]" started-at="2026-04-17T05:16:37Z" name="fundtransfer" description="Fund Transfer" finished-at="2026-04-17T05:16:43Z" duration-ms="5937" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fundtransfer -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:testClasses.FundTransferTest@3ce1e309]" started-at="2026-04-17T05:16:43Z" name="closeBrowser" finished-at="2026-04-17T05:16:43Z" duration-ms="185" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- testClasses.FundTransferTest -->
+    </test> <!-- ChromeTest -->
+  </suite> <!-- RegressionSuite -->
+</testng-results>

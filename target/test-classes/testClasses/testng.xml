@@ -1,0 +1,26 @@
+<suite name="RegressionSuite">
+    <test name="ChromeTest">
+        <parameter name="browser" value="chrome"/>
+        <classes>
+        <class name="testClasses.LoginTest"/>
+            <class name="testClasses.RegisterTest"/>
+            <class name="testClasses.RequestLoanApplicationTest"/>
+            <class name="testClasses.UpdatedInfoTest"/>
+            <class name="testClasses.FundTransferTest"/>
+            <class name="testClasses.Defect_Test"/>
+        </classes>
+    </test>
+    <!-- Edge browser not installed or incompatible - commented out
+    <test name="EdgeTest">
+        <parameter name="browser" value="edge"/>
+        <classes>
+        <class name="testClasses.LoginTest"/>
+            <class name="testClasses.RegisterTest"/>
+            <class name="testClasses.RequestLoanApplicationTest"/>
+            <class name="testClasses.UpdatedInfoTest"/>
+            <class name="testClasses.FundTransferTest"/>
+            <class name="testClasses.Defect_Test"/>
+        </classes>
+    </test>
+    -->
+</suite>

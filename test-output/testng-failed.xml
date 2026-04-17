@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite thread-count="2" parallel="tests" name="Failed suite [RegressionSuite]">
+  <test thread-count="2" parallel="tests" name="EdgeTest(failed)">
+    <parameter name="browser" value="edge"/>
+    <classes>
+      <class name="testClasses.LoginTest">
+        <methods>
+          <include name="setUp"/>
+          <include name="Registerandlogin"/>
+          <include name="closeBrowser"/>
+        </methods>
+      </class> <!-- testClasses.LoginTest -->
+      <class name="testClasses.UpdatedInfoTest">
+        <methods>
+          <include name="UpdatedInfo"/>
+          <include name="closeBrowser"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- testClasses.UpdatedInfoTest -->
+      <class name="testClasses.RegisterTest">
+        <methods>
+          <include name="validatingRegistrationLink"/>
+          <include name="setUp"/>
+          <include name="closeBrowser"/>
+        </methods>
+      </class> <!-- testClasses.RegisterTest -->
+      <class name="testClasses.FundTransferTest">
+        <methods>
+          <include name="setUp"/>
+          <include name="fundtransfer"/>
+          <include name="closeBrowser"/>
+        </methods>
+      </class> <!-- testClasses.FundTransferTest -->
+      <class name="testClasses.RequestLoanApplicationTest">
+        <methods>
+          <include name="closeBrowser"/>
+          <include name="setUp"/>
+          <include name="LoanApp"/>
+        </methods>
+      </class> <!-- testClasses.RequestLoanApplicationTest -->
+    </classes>
+  </test> <!-- EdgeTest(failed) -->
+</suite> <!-- Failed suite [RegressionSuite] -->
